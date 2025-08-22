@@ -1,0 +1,9 @@
+
+<suite name="Suite" parallel="false" verbose="5">
+  <test name="Test">
+  <parameter name="browserType" value="CH" />
+    <classes>
+      <class name="org.iitworkforce.keyword.DriverScript"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
